@@ -1,26 +1,26 @@
 {
   "predictions": [
     {
-      "ticker": "LRE",
-      "name": "Lead Real Estate Co., Ltd",
-      "price3DaysAgo": 1.07,
+      "ticker": "TWG",
+      "name": "Top Wealth Group Holding Limited",
+      "price3DaysAgo": 1.58,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 95,
-      "reasoning": "9.0x volume spike, fresh news catalyst, low float, trending on social media",
+      "reasoning": "10.6x volume spike, fresh news catalyst, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 9.0x",
-        "Float: 1.2M",
-        "News: 3"
+        "Volume: 10.6x",
+        "Float: 0.2M",
+        "News: 7"
       ],
-      "news": "11 Consumer Discretionary Stocks Moving In Tuesday | Why Pyxis Tankers Shares Are Trading Higher By 9%; | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "11 Consumer Discretionary Stocks Moving In Tuesday's Pre-Market Session",
+      "news": "Today's US Market Movers: Top Gainers and Losers | Most Active US Stocks on December 2, 2026: High Vo | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "Today's US Market Movers: Top Gainers and Losers",
       "gap_percent": NaN,
-      "volume_ratio": 9.0,
-      "float": 1.2,
-      "short_percent": 2.6,
-      "news_count": 3,
+      "volume_ratio": 10.6,
+      "float": 0.2,
+      "short_percent": 4.6,
+      "news_count": 7,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -33,238 +33,119 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (9.0x)",
+        "extreme volume (10.6x)",
         "accelerating volume (3 days)",
-        "ultra-low float (1.2M)"
-      ],
-      "social_score": 50,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "EXYN",
-      "name": "Exyn Technologies, Inc.",
-      "price3DaysAgo": 1.07,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "9.8x volume spike, fresh news catalyst, low float, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 9.8x",
-        "Float: 4.5M",
-        "News: 2"
-      ],
-      "news": "Small-Cap Top Movers: Today's US Session Gainers a | iAccess Alpha Virtual Best Ideas Winter Investment | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Small-Cap Top Movers: Today's US Session Gainers and Losers",
-      "gap_percent": NaN,
-      "volume_ratio": 9.8,
-      "float": 4.5,
-      "short_percent": 1.7,
-      "news_count": 2,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (9.8x)",
-        "accelerating volume (3 days)",
-        "ultra-low float (4.5M)"
-      ],
-      "social_score": 50,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "GLAS",
-      "name": "Glass House Brands Inc.",
-      "price3DaysAgo": 1.18,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "16.0x volume spike, fresh news catalyst, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 16.0x",
-        "Float: 78.0M",
-        "News: 8"
-      ],
-      "news": "After-Hours Stock Movers: Dec. 1, 2026 U.S. Sessio | Small-Cap Top Movers: Today's US Session Gainers a | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "After-Hours Stock Movers: Dec. 1, 2026 U.S. Session",
-      "gap_percent": NaN,
-      "volume_ratio": 16.0,
-      "float": 78.0,
-      "short_percent": 0,
-      "news_count": 8,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (16.0x)",
-        "accelerating volume (3 days)",
-        "micro-cap (236M)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "CHOW",
-      "name": "ChowChow Cloud International Holdings Limited",
-      "price3DaysAgo": 3.17,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 70.0,
-      "reasoning": "low float",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.6x",
-        "Float: 1.2M",
-        "Short: 7%"
-      ],
-      "news": "Gap: nan%, Vol: 1.6x",
-      "catalyst": "Technical setup",
-      "gap_percent": NaN,
-      "volume_ratio": 1.6,
-      "float": 1.2,
-      "short_percent": 7.0,
-      "news_count": 0,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "ultra-low float (1.2M)",
-        "micro-cap (12M)"
-      ],
-      "social_score": 0,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "BEZ",
-      "name": "Tradr 2X Short Be Daily ETF",
-      "price3DaysAgo": 4.62,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 70.0,
-      "reasoning": "9.2x volume spike, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 9.2x",
-        "Float: 1000.0M"
-      ],
-      "news": "Gap: nan%, Vol: 9.2x | \ud83d\udd25 Trending based on elevated_activity",
-      "catalyst": "Technical setup",
-      "gap_percent": NaN,
-      "volume_ratio": 9.2,
-      "float": 1000.0,
-      "short_percent": 0,
-      "news_count": 0,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (9.2x)",
-        "accelerating volume (3 days)"
-      ],
-      "social_score": 25,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "HDRN",
-      "name": "HDRN",
-      "price3DaysAgo": 0.17,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 70.0,
-      "reasoning": "\u26a0\ufe0f Very high 41.9x volume, fresh news catalyst, low float, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 41.9x",
-        "Float: 13.0M",
-        "News: 1"
-      ],
-      "news": "Small-Cap Top Movers: Today's US Session Gainers a | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "Small-Cap Top Movers: Today's US Session Gainers and Losers",
-      "gap_percent": NaN,
-      "volume_ratio": 41.9,
-      "float": 13.0,
-      "short_percent": 0,
-      "news_count": 1,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (41.9x)",
-        "accelerating volume (3 days)",
-        "micro-cap (22M)"
+        "ultra-low float (0.2M)"
       ],
       "social_score": 85,
       "is_trending": true,
-      "red_flags": [
-        "\u26a0\ufe0f Very high volume - proceed with caution"
-      ]
+      "red_flags": []
+    },
+    {
+      "ticker": "BYAH",
+      "name": "Park Ha Biological Technology Co., Ltd.",
+      "price3DaysAgo": 1.2,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 95,
+      "reasoning": "13.6x volume spike, fresh news catalyst, low float, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 13.6x",
+        "Float: 0.5M",
+        "News: 9"
+      ],
+      "news": "After-Hours Market Movers: Dec. 2, 2026 Session | Today's US Market Movers: Top Gainers and Losers | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "After-Hours Market Movers: Dec. 2, 2026 Session",
+      "gap_percent": NaN,
+      "volume_ratio": 13.6,
+      "float": 0.5,
+      "short_percent": 0.2,
+      "news_count": 9,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (13.6x)",
+        "accelerating volume (3 days)",
+        "ultra-low float (0.5M)",
+        "micro-cap (46M)"
+      ],
+      "social_score": 85,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "VGAS",
+      "name": "Verde Clean Fuels, Inc.",
+      "price3DaysAgo": 1.0,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 95,
+      "reasoning": "16.9x volume spike, fresh news catalyst, low float, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 16.9x",
+        "Float: 4.2M",
+        "News: 5"
+      ],
+      "news": "Most Active US Stocks on December 2, 2026: High Vo | Unusual Volume Stocks for Dec. 2, 2026 | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "Most Active US Stocks on December 2, 2026: High Volume in Decliners and Gainers",
+      "gap_percent": NaN,
+      "volume_ratio": 16.9,
+      "float": 4.2,
+      "short_percent": 1.2,
+      "news_count": 5,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (16.9x)",
+        "accelerating volume (3 days)",
+        "ultra-low float (4.2M)",
+        "micro-cap (207M)"
+      ],
+      "social_score": 85,
+      "is_trending": true,
+      "red_flags": []
     },
     {
       "ticker": "OBAI",
       "name": "Our Bond, Inc.",
-      "price3DaysAgo": 0.63,
+      "price3DaysAgo": 0.7,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 65.0,
-      "reasoning": "low float",
+      "confidence": 70.0,
+      "reasoning": "fresh news catalyst, low float",
       "keyFactors": [
         "Gap: nan%",
         "Volume: 1.7x",
-        "Float: 1.4M"
+        "Float: 1.4M",
+        "News: 1"
       ],
-      "news": "Gap: nan%, Vol: 1.7x",
-      "catalyst": "Technical setup",
+      "news": "Our Bond Files Prospectus Related To The Registrat",
+      "catalyst": "Our Bond Files Prospectus Related To The Registration Of The Resale Of Up To 4,375,193 Shares Of Com",
       "gap_percent": NaN,
       "volume_ratio": 1.7,
       "float": 1.4,
       "short_percent": 4.2,
-      "news_count": 0,
+      "news_count": 1,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -283,49 +164,10 @@
       "social_score": 0,
       "is_trending": false,
       "red_flags": []
-    },
-    {
-      "ticker": "APYX",
-      "name": "Apyx Medical Corporation",
-      "price3DaysAgo": 2.63,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 55.0,
-      "reasoning": "Technical setup",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.7x",
-        "Float: 30.4M"
-      ],
-      "news": "Gap: nan%, Vol: 1.7x",
-      "catalyst": "Technical setup",
-      "gap_percent": NaN,
-      "volume_ratio": 1.7,
-      "float": 30.4,
-      "short_percent": 0.6,
-      "news_count": 0,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "accelerating volume (3 days)",
-        "micro-cap (107M)"
-      ],
-      "social_score": 0,
-      "is_trending": false,
-      "red_flags": []
     }
   ],
-  "generatedTime": "2026-12-02 01:36 AM",
-  "targetDate": "2026-12-02",
+  "generatedTime": "2026-12-03 01:35 AM",
+  "targetDate": "2026-12-03",
   "tradingStyle": "DAY_TRADING",
   "learningSystem": {
     "enabled": true,
