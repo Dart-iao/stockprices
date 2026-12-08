@@ -1,26 +1,25 @@
 {
   "predictions": [
     {
-      "ticker": "TWG",
-      "name": "Top Wealth Group Holding Limited",
-      "price3DaysAgo": 1.58,
+      "ticker": "EFOI",
+      "name": "Energy Focus, Inc.",
+      "price3DaysAgo": 2.71,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 95,
-      "reasoning": "10.6x volume spike, fresh news catalyst, low float, trending on social media",
+      "reasoning": "6.1x volume spike, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 10.6x",
-        "Float: 0.2M",
-        "News: 7"
+        "Volume: 6.1x",
+        "Float: 2.7M"
       ],
-      "news": "Today's US Market Movers: Top Gainers and Losers | Most Active US Stocks on December 2, 2026: High Vo | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "Today's US Market Movers: Top Gainers and Losers",
+      "news": "Gap: nan%, Vol: 6.1x | \ud83d\udd25 Trending based on moderate_activity",
+      "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 10.6,
-      "float": 0.2,
-      "short_percent": 4.6,
-      "news_count": 7,
+      "volume_ratio": 6.1,
+      "float": 2.7,
+      "short_percent": 1.1,
+      "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -33,35 +32,36 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (10.6x)",
-        "accelerating volume (3 days)",
-        "ultra-low float (0.2M)"
+        "extreme volume (6.1x)",
+        "ultra-low float (2.7M)",
+        "micro-cap (15M)"
       ],
-      "social_score": 85,
+      "social_score": 50,
       "is_trending": true,
       "red_flags": []
     },
     {
-      "ticker": "BYAH",
-      "name": "Park Ha Biological Technology Co., Ltd.",
-      "price3DaysAgo": 1.2,
+      "ticker": "WFF",
+      "name": "WF Holding Limited",
+      "price3DaysAgo": 0.71,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 95,
-      "reasoning": "13.6x volume spike, fresh news catalyst, low float, trending on social media",
+      "reasoning": "\u26a0\ufe0f Very high 45.4x volume, fresh news catalyst, low float, high short interest (49%), trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 13.6x",
+        "Volume: 45.4x",
         "Float: 0.5M",
-        "News: 9"
+        "Short: 49%",
+        "News: 3"
       ],
-      "news": "After-Hours Market Movers: Dec. 2, 2026 Session | Today's US Market Movers: Top Gainers and Losers | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "After-Hours Market Movers: Dec. 2, 2026 Session",
+      "news": "Top US Stock Movers in Today's Session: Gainers an | Gap Movers: Stocks Gapping Higher and Lower in Tod | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "Top US Stock Movers in Today's Session: Gainers and Losers",
       "gap_percent": NaN,
-      "volume_ratio": 13.6,
+      "volume_ratio": 45.4,
       "float": 0.5,
-      "short_percent": 0.2,
-      "news_count": 9,
+      "short_percent": 48.9,
+      "news_count": 3,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -74,36 +74,39 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (13.6x)",
+        "extreme volume (45.4x)",
         "accelerating volume (3 days)",
+        "squeeze setup (float 0.5M + 49% short)",
         "ultra-low float (0.5M)",
-        "micro-cap (46M)"
+        "high short interest (49%)"
       ],
       "social_score": 85,
       "is_trending": true,
-      "red_flags": []
+      "red_flags": [
+        "\u26a0\ufe0f Very high volume - proceed with caution"
+      ]
     },
     {
-      "ticker": "VGAS",
-      "name": "Verde Clean Fuels, Inc.",
-      "price3DaysAgo": 1.0,
+      "ticker": "LENZ",
+      "name": "LENZ Therapeutics, Inc.",
+      "price3DaysAgo": 3.04,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "16.9x volume spike, fresh news catalyst, low float, trending on social media",
+      "confidence": 75.0,
+      "reasoning": "elevated volume, high short interest (35%)",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 16.9x",
-        "Float: 4.2M",
-        "News: 5"
+        "Volume: 2.4x",
+        "Float: 21.0M",
+        "Short: 35%"
       ],
-      "news": "Most Active US Stocks on December 2, 2026: High Vo | Unusual Volume Stocks for Dec. 2, 2026 | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "Most Active US Stocks on December 2, 2026: High Volume in Decliners and Gainers",
+      "news": "Gap: nan%, Vol: 2.4x",
+      "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 16.9,
-      "float": 4.2,
-      "short_percent": 1.2,
-      "news_count": 5,
+      "volume_ratio": 2.4,
+      "float": 21.0,
+      "short_percent": 34.9,
+      "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -116,36 +119,74 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (16.9x)",
-        "accelerating volume (3 days)",
-        "ultra-low float (4.2M)",
-        "micro-cap (207M)"
+        "squeeze setup (float 21.0M + 35% short)",
+        "high short interest (35%)",
+        "micro-cap (85M)"
       ],
-      "social_score": 85,
+      "social_score": 10,
+      "is_trending": false,
+      "red_flags": []
+    },
+    {
+      "ticker": "ELRY",
+      "name": "Elroy Air, Inc.",
+      "price3DaysAgo": 3.9,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 75.0,
+      "reasoning": "23.3x volume spike, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 23.3x",
+        "Float: 105.5M"
+      ],
+      "news": "Gap: nan%, Vol: 23.3x | \ud83d\udd25 Trending based on moderate_activity",
+      "catalyst": "Technical setup",
+      "gap_percent": NaN,
+      "volume_ratio": 23.3,
+      "float": 105.5,
+      "short_percent": 0,
+      "news_count": 0,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (23.3x)",
+        "accelerating volume (3 days)"
+      ],
+      "social_score": 40,
       "is_trending": true,
       "red_flags": []
     },
     {
-      "ticker": "OBAI",
-      "name": "Our Bond, Inc.",
-      "price3DaysAgo": 0.7,
+      "ticker": "MNRO",
+      "name": "Monro, Inc.",
+      "price3DaysAgo": 7.13,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 70.0,
-      "reasoning": "fresh news catalyst, low float",
+      "confidence": 65.0,
+      "reasoning": "high short interest (42%)",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 1.7x",
-        "Float: 1.4M",
-        "News: 1"
+        "Volume: 1.4x",
+        "Float: 29.5M",
+        "Short: 42%"
       ],
-      "news": "Our Bond Files Prospectus Related To The Registrat",
-      "catalyst": "Our Bond Files Prospectus Related To The Registration Of The Resale Of Up To 4,375,193 Shares Of Com",
+      "news": "Gap: nan%, Vol: 1.4x",
+      "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 1.7,
-      "float": 1.4,
-      "short_percent": 4.2,
-      "news_count": 1,
+      "volume_ratio": 1.4,
+      "float": 29.5,
+      "short_percent": 42.1,
+      "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -159,15 +200,17 @@
       "tier": 2,
       "momentum_indicators": [
         "accelerating volume (3 days)",
-        "ultra-low float (1.4M)"
+        "squeeze setup (float 29.5M + 42% short)",
+        "high short interest (42%)",
+        "micro-cap (204M)"
       ],
       "social_score": 0,
       "is_trending": false,
       "red_flags": []
     }
   ],
-  "generatedTime": "2026-12-03 01:35 AM",
-  "targetDate": "2026-12-03",
+  "generatedTime": "2026-12-08 01:36 AM",
+  "targetDate": "2026-12-08",
   "tradingStyle": "DAY_TRADING",
   "learningSystem": {
     "enabled": true,
