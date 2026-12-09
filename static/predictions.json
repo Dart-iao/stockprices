@@ -1,66 +1,26 @@
 {
   "predictions": [
     {
-      "ticker": "EFOI",
-      "name": "Energy Focus, Inc.",
-      "price3DaysAgo": 2.71,
+      "ticker": "RAYA",
+      "name": "Erayak Power Solution Group Inc.",
+      "price3DaysAgo": 0.57,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 95,
-      "reasoning": "6.1x volume spike, low float, trending on social media",
+      "reasoning": "17.3x volume spike, fresh news catalyst, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 6.1x",
-        "Float: 2.7M"
-      ],
-      "news": "Gap: nan%, Vol: 6.1x | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Technical setup",
-      "gap_percent": NaN,
-      "volume_ratio": 6.1,
-      "float": 2.7,
-      "short_percent": 1.1,
-      "news_count": 0,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (6.1x)",
-        "ultra-low float (2.7M)",
-        "micro-cap (15M)"
-      ],
-      "social_score": 50,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "WFF",
-      "name": "WF Holding Limited",
-      "price3DaysAgo": 0.71,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "\u26a0\ufe0f Very high 45.4x volume, fresh news catalyst, low float, high short interest (49%), trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 45.4x",
-        "Float: 0.5M",
-        "Short: 49%",
+        "Volume: 17.3x",
+        "Float: 1.0M",
+        "Short: 9%",
         "News: 3"
       ],
-      "news": "Top US Stock Movers in Today's Session: Gainers an | Gap Movers: Stocks Gapping Higher and Lower in Tod | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "Top US Stock Movers in Today's Session: Gainers and Losers",
+      "news": "Top US Stock Gainers and Losers in Today's Session | 12 Industrials Stocks Moving In Tuesday's Pre-Mark | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "Top US Stock Gainers and Losers in Today's Session",
       "gap_percent": NaN,
-      "volume_ratio": 45.4,
-      "float": 0.5,
-      "short_percent": 48.9,
+      "volume_ratio": 17.3,
+      "float": 1.0,
+      "short_percent": 8.7,
       "news_count": 3,
       "isPrediction": true,
       "learningWeights": {
@@ -74,38 +34,33 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (45.4x)",
+        "extreme volume (17.3x)",
         "accelerating volume (3 days)",
-        "squeeze setup (float 0.5M + 49% short)",
-        "ultra-low float (0.5M)",
-        "high short interest (49%)"
+        "ultra-low float (1.0M)"
       ],
       "social_score": 85,
       "is_trending": true,
-      "red_flags": [
-        "\u26a0\ufe0f Very high volume - proceed with caution"
-      ]
+      "red_flags": []
     },
     {
-      "ticker": "LENZ",
-      "name": "LENZ Therapeutics, Inc.",
-      "price3DaysAgo": 3.04,
+      "ticker": "JUNS",
+      "name": "Jupiter Neurosciences, Inc.",
+      "price3DaysAgo": 1.33,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 75.0,
-      "reasoning": "elevated volume, high short interest (35%)",
+      "confidence": 95,
+      "reasoning": "21.2x volume spike, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 2.4x",
-        "Float: 21.0M",
-        "Short: 35%"
+        "Volume: 21.2x",
+        "Float: 1.0M"
       ],
-      "news": "Gap: nan%, Vol: 2.4x",
+      "news": "Gap: nan%, Vol: 21.2x | \ud83d\udd25 Trending based on high_activity",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 2.4,
-      "float": 21.0,
-      "short_percent": 34.9,
+      "volume_ratio": 21.2,
+      "float": 1.0,
+      "short_percent": 3.1,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -119,32 +74,231 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "squeeze setup (float 21.0M + 35% short)",
-        "high short interest (35%)",
-        "micro-cap (85M)"
+        "extreme volume (21.2x)",
+        "accelerating volume (3 days)",
+        "ultra-low float (1.0M)"
+      ],
+      "social_score": 85,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "DWSN",
+      "name": "Dawson Geophysical Company",
+      "price3DaysAgo": 1.94,
+      "priceToday": 2.1,
+      "predictedMove": "+8% (Moderate)",
+      "confidence": 90.0,
+      "reasoning": "elevated volume, Solid 8.2% gap, low float",
+      "keyFactors": [
+        "Gap: 8.2%",
+        "Volume: 2.2x",
+        "Float: 6.3M"
+      ],
+      "news": "Gap: 8.2%, Vol: 2.2x",
+      "catalyst": "Technical setup",
+      "gap_percent": 8.2,
+      "volume_ratio": 2.2,
+      "float": 6.3,
+      "short_percent": 0.7,
+      "news_count": 0,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 1,
+      "momentum_indicators": [],
+      "social_score": 20,
+      "is_trending": false,
+      "red_flags": []
+    },
+    {
+      "ticker": "SMDS",
+      "name": "DS Smith plc",
+      "price3DaysAgo": 8.74,
+      "priceToday": 9.25,
+      "predictedMove": "+4%",
+      "confidence": 90.0,
+      "reasoning": "4.6x volume spike, Solid 5.8% gap, fresh news catalyst, trending on social media",
+      "keyFactors": [
+        "Gap: 5.8%",
+        "Volume: 4.6x",
+        "Float: 1000.0M",
+        "News: 3"
+      ],
+      "news": "DS Smith returns to LSE Main Market as independent | International Paper finalizes separation from DS S | \ud83d\udd25 Trending based on elevated_activity",
+      "catalyst": "DS Smith returns to LSE Main Market as independent company",
+      "gap_percent": 5.8,
+      "volume_ratio": 4.6,
+      "float": 1000.0,
+      "short_percent": 0,
+      "news_count": 3,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 1,
+      "momentum_indicators": [],
+      "social_score": 25,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "IMUX",
+      "name": "Immunic, Inc.",
+      "price3DaysAgo": 7.7,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 85.0,
+      "reasoning": "\u26a0\ufe0f Very high 42.2x volume, fresh news catalyst, low float, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 42.2x",
+        "Float: 15.7M",
+        "Short: 13%",
+        "News: 4"
+      ],
+      "news": "Immunic reviews next steps after Phase 3 MS trial  | Immunic Announces Topline Results for Phase 3 ENSU | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "Immunic reviews next steps after Phase 3 MS trial results",
+      "gap_percent": NaN,
+      "volume_ratio": 42.2,
+      "float": 15.7,
+      "short_percent": 13.4,
+      "news_count": 4,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (42.2x)",
+        "accelerating volume (3 days)",
+        "squeeze setup (float 15.7M + 13% short)",
+        "micro-cap (17M)"
+      ],
+      "social_score": 85,
+      "is_trending": true,
+      "red_flags": [
+        "\u26a0\ufe0f Very high volume - proceed with caution"
+      ]
+    },
+    {
+      "ticker": "SPWR",
+      "name": "SunPower Inc.",
+      "price3DaysAgo": 3.58,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 80.0,
+      "reasoning": "elevated volume, fresh news catalyst, low float",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 2.1x",
+        "Float: 2.7M",
+        "Short: 8%",
+        "News: 2"
+      ],
+      "news": "Top US Stock Gainers and Losers in Today's Session | 12 Industrials Stocks Moving In Monday's Pre-Marke",
+      "catalyst": "Top US Stock Gainers and Losers in Today's Session",
+      "gap_percent": NaN,
+      "volume_ratio": 2.1,
+      "float": 2.7,
+      "short_percent": 8.4,
+      "news_count": 2,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "ultra-low float (2.7M)",
+        "micro-cap (49M)"
       ],
       "social_score": 10,
       "is_trending": false,
       "red_flags": []
     },
     {
-      "ticker": "ELRY",
-      "name": "Elroy Air, Inc.",
-      "price3DaysAgo": 3.9,
+      "ticker": "DWTX",
+      "name": "Dogwood Therapeutics, Inc.",
+      "price3DaysAgo": 0.59,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 75.0,
-      "reasoning": "23.3x volume spike, trending on social media",
+      "confidence": 70.0,
+      "reasoning": "fresh news catalyst, low float",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 23.3x",
-        "Float: 105.5M"
+        "Volume: 1.6x",
+        "Float: 3.2M",
+        "News: 1"
       ],
-      "news": "Gap: nan%, Vol: 23.3x | \ud83d\udd25 Trending based on moderate_activity",
+      "news": "Top US Stock Gainers and Losers in Today's Session",
+      "catalyst": "Top US Stock Gainers and Losers in Today's Session",
+      "gap_percent": NaN,
+      "volume_ratio": 1.6,
+      "float": 3.2,
+      "short_percent": 0.7,
+      "news_count": 1,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "ultra-low float (3.2M)",
+        "micro-cap (17M)"
+      ],
+      "social_score": 0,
+      "is_trending": false,
+      "red_flags": []
+    },
+    {
+      "ticker": "OPNW",
+      "name": "OpenWorld, Inc.",
+      "price3DaysAgo": 4.69,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 65.0,
+      "reasoning": "low float",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 1.9x",
+        "Float: 1.6M"
+      ],
+      "news": "Gap: nan%, Vol: 1.9x",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 23.3,
-      "float": 105.5,
+      "volume_ratio": 1.9,
+      "float": 1.6,
       "short_percent": 0,
       "news_count": 0,
       "isPrediction": true,
@@ -159,58 +313,16 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (23.3x)",
-        "accelerating volume (3 days)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "MNRO",
-      "name": "Monro, Inc.",
-      "price3DaysAgo": 7.13,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 65.0,
-      "reasoning": "high short interest (42%)",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.4x",
-        "Float: 29.5M",
-        "Short: 42%"
-      ],
-      "news": "Gap: nan%, Vol: 1.4x",
-      "catalyst": "Technical setup",
-      "gap_percent": NaN,
-      "volume_ratio": 1.4,
-      "float": 29.5,
-      "short_percent": 42.1,
-      "news_count": 0,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
         "accelerating volume (3 days)",
-        "squeeze setup (float 29.5M + 42% short)",
-        "high short interest (42%)",
-        "micro-cap (204M)"
+        "ultra-low float (1.6M)"
       ],
       "social_score": 0,
       "is_trending": false,
       "red_flags": []
     }
   ],
-  "generatedTime": "2026-12-08 01:36 AM",
-  "targetDate": "2026-12-08",
+  "generatedTime": "2026-12-09 01:35 AM",
+  "targetDate": "2026-12-09",
   "tradingStyle": "DAY_TRADING",
   "learningSystem": {
     "enabled": true,
