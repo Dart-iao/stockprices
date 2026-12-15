@@ -1,27 +1,27 @@
 {
   "predictions": [
     {
-      "ticker": "FFAI",
-      "name": "Faraday Future Intelligent Electric Inc.",
-      "price3DaysAgo": 0.09,
+      "ticker": "GNLN",
+      "name": "Greenlane Holdings, Inc.",
+      "price3DaysAgo": 1.15,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 95,
-      "reasoning": "21.6x volume spike, fresh news catalyst, low float, high short interest (39%), trending on social media",
+      "reasoning": "3.2x volume spike, fresh news catalyst, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 21.6x",
-        "Float: 12.7M",
-        "Short: 39%",
-        "News: 6"
+        "Volume: 3.2x",
+        "Float: 0.8M",
+        "Short: 5%",
+        "News: 7"
       ],
-      "news": "Top US Market Movers for Dec. 9, 2026: XHG Gains 1 | Most Active US Stocks on December 9, 2026 | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "Top US Market Movers for Dec. 9, 2026: XHG Gains 144.0% as WFF Falls 55.84%",
+      "news": "US Stock Movers: Today's Biggest Gainers and Loser | Most Active US Stocks on December 14: Faraday Futu | \ud83d\udd25 Trending based on elevated_activity",
+      "catalyst": "US Stock Movers: Today's Biggest Gainers and Losers",
       "gap_percent": NaN,
-      "volume_ratio": 21.6,
-      "float": 12.7,
-      "short_percent": 39.0,
-      "news_count": 6,
+      "volume_ratio": 3.2,
+      "float": 0.8,
+      "short_percent": 5.3,
+      "news_count": 7,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -34,73 +34,33 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (21.6x)",
-        "squeeze setup (float 12.7M + 39% short)",
-        "high short interest (39%)"
+        "extreme volume (3.2x)",
+        "ultra-low float (0.8M)"
       ],
-      "social_score": 85,
+      "social_score": 40,
       "is_trending": true,
       "red_flags": []
     },
     {
-      "ticker": "WORX",
-      "name": "SCWorx Corp.",
-      "price3DaysAgo": 1.14,
+      "ticker": "BIYA",
+      "name": "Baiya International Group Inc.",
+      "price3DaysAgo": 1.2,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "28.3x volume spike, low float, trending on social media",
+      "confidence": 80.0,
+      "reasoning": "\u26a0\ufe0f Very high 45.9x volume, fresh news catalyst, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 28.3x",
-        "Float: 1.4M"
-      ],
-      "news": "Gap: nan%, Vol: 28.3x | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "Technical setup",
-      "gap_percent": NaN,
-      "volume_ratio": 28.3,
-      "float": 1.4,
-      "short_percent": 2.5,
-      "news_count": 0,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (28.3x)",
-        "ultra-low float (1.4M)"
-      ],
-      "social_score": 85,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "TGHL",
-      "name": "The Growhub Limited",
-      "price3DaysAgo": 1.25,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "9.4x volume spike, fresh news catalyst, low float, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 9.4x",
-        "Float: 1.9M",
+        "Volume: 45.9x",
+        "Float: 3.3M",
         "News: 1"
       ],
-      "news": "Postmarket Movers: After-Hours Gainers and Losers  | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Postmarket Movers: After-Hours Gainers and Losers From Dec. 9, 2026",
+      "news": "After-Hours Market Movers: Biggest Gainers and Los | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "After-Hours Market Movers: Biggest Gainers and Losers Following Today's US Close",
       "gap_percent": NaN,
-      "volume_ratio": 9.4,
-      "float": 1.9,
-      "short_percent": 0.6,
+      "volume_ratio": 45.9,
+      "float": 3.3,
+      "short_percent": 2.4,
       "news_count": 1,
       "isPrediction": true,
       "learningWeights": {
@@ -114,252 +74,10 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (9.4x)",
-        "ultra-low float (1.9M)"
-      ],
-      "social_score": 50,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "IVA",
-      "name": "Inventiva S.A.",
-      "price3DaysAgo": 2.97,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95.0,
-      "reasoning": "13.1x volume spike, fresh news catalyst, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 13.1x",
-        "Float: 180.0M",
-        "News: 10"
-      ],
-      "news": "Most Active US Stocks on December 9, 2026 | Sector Update: Healthcare Stocks Lower in Afternoo | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Most Active US Stocks on December 9, 2026",
-      "gap_percent": NaN,
-      "volume_ratio": 13.1,
-      "float": 180.0,
-      "short_percent": 4.8,
-      "news_count": 10,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (13.1x)",
+        "extreme volume (45.9x)",
         "accelerating volume (3 days)",
-        "micro-cap (123M)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "FAMI",
-      "name": "Farmmi, Inc.",
-      "price3DaysAgo": 0.38,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 85.0,
-      "reasoning": "fresh news catalyst, low float",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.8x",
-        "Float: 8.6M",
-        "News: 8"
-      ],
-      "news": "Postmarket Movers: After-Hours Gainers and Losers  | Most Active US Stocks on December 9, 2026",
-      "catalyst": "Postmarket Movers: After-Hours Gainers and Losers From Dec. 9, 2026",
-      "gap_percent": NaN,
-      "volume_ratio": 1.8,
-      "float": 8.6,
-      "short_percent": 4.3,
-      "news_count": 8,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "ultra-low float (8.6M)",
-        "micro-cap (84M)"
-      ],
-      "social_score": 0,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "NUS",
-      "name": "Nu Skin Enterprises, Inc.",
-      "price3DaysAgo": 3.61,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 85.0,
-      "reasoning": "\u26a0\ufe0f Very high 31.4x volume, fresh news catalyst, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 31.4x",
-        "Float: 47.3M",
-        "Short: 9%",
-        "News: 6"
-      ],
-      "news": "Nu Skin Enterprises, Inc. Enters Into Agreement an | Top US Market Movers for Dec. 9, 2026: XHG Gains 1 | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Nu Skin Enterprises, Inc. Enters Into Agreement and Plan of Merger",
-      "gap_percent": NaN,
-      "volume_ratio": 31.4,
-      "float": 47.3,
-      "short_percent": 9.2,
-      "news_count": 6,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (31.4x)",
-        "micro-cap (251M)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": [
-        "\u26a0\ufe0f Very high volume - proceed with caution"
-      ]
-    },
-    {
-      "ticker": "CURR",
-      "name": "CURRENC Group Inc.",
-      "price3DaysAgo": 2.46,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 80.0,
-      "reasoning": "3.0x volume spike, fresh news catalyst",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 3.0x",
-        "Float: 36.5M",
-        "News: 3"
-      ],
-      "news": "Top US Market Movers for Dec. 9, 2026: XHG Gains 1 | Today's US Session Top Movers: Biggest Gainers and",
-      "catalyst": "Top US Market Movers for Dec. 9, 2026: XHG Gains 144.0% as WFF Falls 55.84%",
-      "gap_percent": NaN,
-      "volume_ratio": 3.0,
-      "float": 36.5,
-      "short_percent": 1.2,
-      "news_count": 3,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (3.0x)",
-        "micro-cap (102M)"
-      ],
-      "social_score": 15,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "ENRD",
-      "name": "Einride AB (publ)",
-      "price3DaysAgo": 1.66,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 80.0,
-      "reasoning": "27.2x volume spike, fresh news catalyst, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 27.2x",
-        "Float: 123.5M",
-        "News: 2"
-      ],
-      "news": "Einride to Expand Electric Freight Fleet with Post | Einride Extends Electric Freight For PostNord Norw | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Einride to Expand Electric Freight Fleet with PostNord in Norway",
-      "gap_percent": NaN,
-      "volume_ratio": 27.2,
-      "float": 123.5,
-      "short_percent": 0,
-      "news_count": 2,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (27.2x)",
-        "accelerating volume (3 days)",
-        "micro-cap (129M)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "YAAS",
-      "name": "Youxin Technology Ltd",
-      "price3DaysAgo": 4.6,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 75.0,
-      "reasoning": "\u26a0\ufe0f Very high 32.4x volume, low float, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 32.4x",
-        "Float: 1.0M"
-      ],
-      "news": "Gap: nan%, Vol: 32.4x | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "Technical setup",
-      "gap_percent": NaN,
-      "volume_ratio": 32.4,
-      "float": 1.0,
-      "short_percent": 0,
-      "news_count": 0,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (32.4x)",
-        "ultra-low float (1.0M)"
+        "ultra-low float (3.3M)",
+        "micro-cap (14M)"
       ],
       "social_score": 85,
       "is_trending": true,
@@ -368,24 +86,185 @@
       ]
     },
     {
-      "ticker": "LVLU",
-      "name": "Lulu's Fashion Lounge Holdings, Inc.",
-      "price3DaysAgo": 3.9,
+      "ticker": "IZM",
+      "name": "ICZOOM Group Inc.",
+      "price3DaysAgo": 1.09,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 80.0,
+      "reasoning": "fresh news catalyst, low float",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 1.7x",
+        "Float: 1.6M",
+        "News: 5"
+      ],
+      "news": "US Stock Movers: Today's Biggest Gainers and Loser | Top US Stock Gainers and Losers in Today's Session",
+      "catalyst": "US Stock Movers: Today's Biggest Gainers and Losers",
+      "gap_percent": NaN,
+      "volume_ratio": 1.7,
+      "float": 1.6,
+      "short_percent": 1.3,
+      "news_count": 5,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "accelerating volume (3 days)",
+        "ultra-low float (1.6M)"
+      ],
+      "social_score": 0,
+      "is_trending": false,
+      "red_flags": []
+    },
+    {
+      "ticker": "GAUZ",
+      "name": "Gauzy Ltd.",
+      "price3DaysAgo": 2.53,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 75.0,
+      "reasoning": "elevated volume, fresh news catalyst, low float",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 2.9x",
+        "Float: 0.2M",
+        "News: 1"
+      ],
+      "news": "12 Information Technology Stocks Moving In Monday'",
+      "catalyst": "12 Information Technology Stocks Moving In Monday's Pre-Market Session",
+      "gap_percent": NaN,
+      "volume_ratio": 2.9,
+      "float": 0.2,
+      "short_percent": 0.3,
+      "news_count": 1,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "accelerating volume (3 days)",
+        "ultra-low float (0.2M)",
+        "micro-cap (14M)"
+      ],
+      "social_score": 10,
+      "is_trending": false,
+      "red_flags": []
+    },
+    {
+      "ticker": "CURR",
+      "name": "CURRENC Group Inc.",
+      "price3DaysAgo": 0.52,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 70.0,
+      "reasoning": "4.2x volume spike",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 4.2x",
+        "Float: 36.5M"
+      ],
+      "news": "Gap: nan%, Vol: 4.2x",
+      "catalyst": "Technical setup",
+      "gap_percent": NaN,
+      "volume_ratio": 4.2,
+      "float": 36.5,
+      "short_percent": 1.1,
+      "news_count": 0,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (4.2x)",
+        "accelerating volume (3 days)",
+        "micro-cap (71M)"
+      ],
+      "social_score": 15,
+      "is_trending": false,
+      "red_flags": []
+    },
+    {
+      "ticker": "NINE",
+      "name": "Nine Energy Service, Inc.",
+      "price3DaysAgo": 5.57,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 65.0,
-      "reasoning": "low float",
+      "reasoning": "fresh news catalyst, low float",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 2.0x",
-        "Float: 1.3M"
+        "Volume: 1.5x",
+        "Float: 9.3M",
+        "News: 1"
       ],
-      "news": "Gap: nan%, Vol: 2.0x",
+      "news": "Nine Mile Metals gets Atrium backing after promisi",
+      "catalyst": "Nine Mile Metals gets Atrium backing after promising metallurgical testwork",
+      "gap_percent": NaN,
+      "volume_ratio": 1.5,
+      "float": 9.3,
+      "short_percent": 2.1,
+      "news_count": 1,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "ultra-low float (9.3M)",
+        "micro-cap (70M)"
+      ],
+      "social_score": 0,
+      "is_trending": false,
+      "red_flags": []
+    },
+    {
+      "ticker": "ONEN",
+      "name": "ONE Nuclear Energy Inc.",
+      "price3DaysAgo": 0.59,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 60.0,
+      "reasoning": "elevated volume, low float",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 2.5x",
+        "Float: 11.0M"
+      ],
+      "news": "Gap: nan%, Vol: 2.5x",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 2.0,
-      "float": 1.3,
-      "short_percent": 0.3,
+      "volume_ratio": 2.5,
+      "float": 11.0,
+      "short_percent": 0,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -400,16 +279,15 @@
       "tier": 2,
       "momentum_indicators": [
         "accelerating volume (3 days)",
-        "ultra-low float (1.3M)",
-        "micro-cap (11M)"
+        "micro-cap (55M)"
       ],
-      "social_score": 0,
+      "social_score": 10,
       "is_trending": false,
       "red_flags": []
     }
   ],
-  "generatedTime": "2026-12-10 01:35 AM",
-  "targetDate": "2026-12-10",
+  "generatedTime": "2026-12-15 01:39 AM",
+  "targetDate": "2026-12-15",
   "tradingStyle": "DAY_TRADING",
   "learningSystem": {
     "enabled": true,
