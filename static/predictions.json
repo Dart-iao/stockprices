@@ -1,25 +1,25 @@
 {
   "predictions": [
     {
-      "ticker": "FOFO",
-      "name": "Hang Feng Technology Innovation Co., Ltd.",
-      "price3DaysAgo": 2.26,
+      "ticker": "TRIB",
+      "name": "Trinity Biotech plc",
+      "price3DaysAgo": 5.48,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 95,
-      "reasoning": "5.0x volume spike, fresh news catalyst, low float, trending on social media",
+      "reasoning": "6.2x volume spike, fresh news catalyst, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 5.0x",
-        "Float: 3.9M",
+        "Volume: 6.2x",
+        "Float: 0.5M",
         "News: 3"
       ],
-      "news": "Top US Stock Gainers and Losers in Today's Session | U Power Signs Embodied AI Data Agreement with HF H | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Top US Stock Gainers and Losers in Today's Session",
+      "news": "12 Health Care Stocks Moving In Wednesday's Pre-Ma | Why Worthington Enterprises Shares Are Trading Hig | \ud83d\udd25 Trending based on moderate_activity",
+      "catalyst": "12 Health Care Stocks Moving In Wednesday's Pre-Market Session",
       "gap_percent": NaN,
-      "volume_ratio": 5.0,
-      "float": 3.9,
-      "short_percent": 0.0,
+      "volume_ratio": 6.2,
+      "float": 0.5,
+      "short_percent": 3.6,
       "news_count": 3,
       "isPrediction": true,
       "learningWeights": {
@@ -33,33 +33,116 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (5.0x)",
+        "extreme volume (6.2x)",
         "accelerating volume (3 days)",
-        "ultra-low float (3.9M)"
+        "ultra-low float (0.5M)"
       ],
       "social_score": 50,
       "is_trending": true,
       "red_flags": []
     },
     {
-      "ticker": "WTF",
-      "name": "Waton Financial Limited",
-      "price3DaysAgo": 0.97,
+      "ticker": "ANNX",
+      "name": "Annexon, Inc.",
+      "price3DaysAgo": 2.77,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "11.9x volume spike, low float, trending on social media",
+      "confidence": 95.0,
+      "reasoning": "4.3x volume spike, fresh news catalyst, high short interest (16%)",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 11.9x",
-        "Float: 6.3M"
+        "Volume: 4.3x",
+        "Float: 174.7M",
+        "Short: 16%",
+        "News: 10"
       ],
-      "news": "Gap: nan%, Vol: 11.9x | \ud83d\udd25 Trending based on high_activity",
+      "news": "US Stock Market Movers: Top Gainers and Biggest Lo | Top US Stock Gainers and Decliners for Today's Ses",
+      "catalyst": "US Stock Market Movers: Top Gainers and Biggest Losers for Dec. 16, 2026",
+      "gap_percent": NaN,
+      "volume_ratio": 4.3,
+      "float": 174.7,
+      "short_percent": 16.2,
+      "news_count": 10,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (4.3x)",
+        "accelerating volume (3 days)",
+        "micro-cap (294M)"
+      ],
+      "social_score": 15,
+      "is_trending": false,
+      "red_flags": []
+    },
+    {
+      "ticker": "AMOD",
+      "name": "Alpha Modus Holdings, Inc.",
+      "price3DaysAgo": 0.05,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 90.0,
+      "reasoning": "17.7x volume spike, fresh news catalyst, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 17.7x",
+        "Float: 53.8M",
+        "News: 3"
+      ],
+      "news": "After-Hours Stock Movers: Largest Gainers and Lose | Most Active US Stocks: OLB, AMOD and BZAI Lead Tod | \ud83d\udd25 Trending based on moderate_activity",
+      "catalyst": "After-Hours Stock Movers: Largest Gainers and Losers From Today's Session",
+      "gap_percent": NaN,
+      "volume_ratio": 17.7,
+      "float": 53.8,
+      "short_percent": 1.0,
+      "news_count": 3,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (17.7x)",
+        "accelerating volume (3 days)"
+      ],
+      "social_score": 40,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "OMSW",
+      "name": "Ohmyswift Limited",
+      "price3DaysAgo": 1.04,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 80.0,
+      "reasoning": "elevated volume, low float",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 2.6x",
+        "Float: 0.5M",
+        "Short: 12%"
+      ],
+      "news": "Gap: nan%, Vol: 2.6x",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 11.9,
-      "float": 6.3,
-      "short_percent": 2.5,
+      "volume_ratio": 2.6,
+      "float": 0.5,
+      "short_percent": 12.4,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -73,199 +156,35 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (11.9x)",
         "accelerating volume (3 days)",
-        "ultra-low float (6.3M)",
-        "micro-cap (31M)"
-      ],
-      "social_score": 85,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "BDRX",
-      "name": "Biodexa Pharmaceuticals Plc",
-      "price3DaysAgo": 3.16,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "4.7x volume spike, fresh news catalyst, low float, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 4.7x",
-        "Float: 0.1M",
-        "News: 7"
-      ],
-      "news": "Top US Stock Gainers and Losers in Today's Session | US Market Movers: Session Top Gainers and Losers | \ud83d\udd25 Trending based on elevated_activity",
-      "catalyst": "Top US Stock Gainers and Losers in Today's Session",
-      "gap_percent": NaN,
-      "volume_ratio": 4.7,
-      "float": 0.1,
-      "short_percent": 1.5,
-      "news_count": 7,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (4.7x)",
-        "accelerating volume (3 days)",
-        "ultra-low float (0.1M)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "ABSI",
-      "name": "Absci Corporation",
-      "price3DaysAgo": 10.28,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "21.2x volume spike, fresh news catalyst, high short interest (26%), trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 21.2x",
-        "Float: 164.7M",
-        "Short: 26%",
-        "News: 10"
-      ],
-      "news": "Absci Plummets, Helping The Best-Performing IPO Of | Most-Active US Stocks for Dec. 15, 2026: Wide Pric | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Absci Plummets, Helping The Best-Performing IPO Of 2026 To Surge \u2014 Again",
-      "gap_percent": NaN,
-      "volume_ratio": 21.2,
-      "float": 164.7,
-      "short_percent": 26.3,
-      "news_count": 10,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (21.2x)",
-        "high short interest (26%)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "SPWH",
-      "name": "Sportsman's Warehouse Holdings, Inc.",
-      "price3DaysAgo": 1.39,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "9.5x volume spike, fresh news catalyst, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 9.5x",
-        "Float: 34.3M",
-        "News: 9"
-      ],
-      "news": "Top US Stock Gainers and Losers in Today's Session | US Market Movers: Session Top Gainers and Losers | \ud83d\udd25 Trending based on elevated_activity",
-      "catalyst": "Top US Stock Gainers and Losers in Today's Session",
-      "gap_percent": NaN,
-      "volume_ratio": 9.5,
-      "float": 34.3,
-      "short_percent": 0.9,
-      "news_count": 9,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (9.5x)",
-        "accelerating volume (3 days)",
-        "micro-cap (105M)"
-      ],
-      "social_score": 25,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "YAAS",
-      "name": "Youxin Technology Ltd",
-      "price3DaysAgo": 2.37,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 90.0,
-      "reasoning": "elevated volume, fresh news catalyst, low float",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 2.6x",
-        "Float: 1.0M",
-        "News: 9"
-      ],
-      "news": "Top US Stock Gainers and Losers in Today's Session | Unusual-Volume US Stock Movers in Today's Session",
-      "catalyst": "Top US Stock Gainers and Losers in Today's Session",
-      "gap_percent": NaN,
-      "volume_ratio": 2.6,
-      "float": 1.0,
-      "short_percent": 0,
-      "news_count": 9,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "ultra-low float (1.0M)",
-        "micro-cap (20M)"
+        "squeeze setup (float 0.5M + 12% short)",
+        "ultra-low float (0.5M)",
+        "micro-cap (21M)"
       ],
       "social_score": 10,
       "is_trending": false,
       "red_flags": []
     },
     {
-      "ticker": "PPCB",
-      "name": "Propanc Biopharma, Inc.",
-      "price3DaysAgo": 1.87,
+      "ticker": "TMCR",
+      "name": "The Metals Royalty Company Inc.",
+      "price3DaysAgo": 1.33,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 80.0,
-      "reasoning": "\u26a0\ufe0f EXTREME 84.8x volume (SUSPICIOUS), fresh news catalyst, low float, trending on social media",
+      "reasoning": "5.0x volume spike, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 84.8x",
-        "Float: 0.7M",
-        "News: 10"
+        "Volume: 5.0x",
+        "Float: 21.6M"
       ],
-      "news": "Top US Stock Gainers and Losers in Today's Session | Most-Active US Stocks for Dec. 15, 2026: Wide Pric | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "Top US Stock Gainers and Losers in Today's Session",
+      "news": "Gap: nan%, Vol: 5.0x | \ud83d\udd25 Trending based on elevated_activity",
+      "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 84.8,
-      "float": 0.7,
-      "short_percent": 1.8,
-      "news_count": 10,
+      "volume_ratio": 5.0,
+      "float": 21.6,
+      "short_percent": 0.5,
+      "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -278,9 +197,50 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (84.8x)",
-        "accelerating volume (3 days)",
-        "ultra-low float (0.7M)"
+        "extreme volume (5.0x)",
+        "micro-cap (133M)"
+      ],
+      "social_score": 25,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "CSAI",
+      "name": "Cloudastructure Inc.",
+      "price3DaysAgo": 0.38,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 75.0,
+      "reasoning": "\u26a0\ufe0f EXTREME 71.0x volume (SUSPICIOUS), fresh news catalyst, low float, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 71.0x",
+        "Float: 1.2M",
+        "Short: 10%",
+        "News: 4"
+      ],
+      "news": "After-Hours Stock Movers: Largest Gainers and Lose | US Stock Market Movers: Top Gainers and Biggest Lo | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "After-Hours Stock Movers: Largest Gainers and Losers From Today's Session",
+      "gap_percent": NaN,
+      "volume_ratio": 71.0,
+      "float": 1.2,
+      "short_percent": 10.3,
+      "news_count": 4,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (71.0x)",
+        "squeeze setup (float 1.2M + 10% short)",
+        "ultra-low float (1.2M)"
       ],
       "social_score": 65,
       "is_trending": true,
@@ -289,67 +249,27 @@
       ]
     },
     {
-      "ticker": "POWW",
-      "name": "Outdoor Holding Company",
-      "price3DaysAgo": 2.77,
+      "ticker": "NVTS",
+      "name": "Navitas Semiconductor Corporation",
+      "price3DaysAgo": 6.68,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 70.0,
-      "reasoning": "3.7x volume spike, fresh news catalyst",
+      "confidence": 75.0,
+      "reasoning": "fresh news catalyst, high short interest (20%)",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 3.7x",
-        "Float: 93.3M",
-        "News: 1"
+        "Volume: 1.3x",
+        "Float: 251.2M",
+        "Short: 20%",
+        "News: 9"
       ],
-      "news": "'Gun Sales Surge as Blue Wave and Tech Outages Sup",
-      "catalyst": "'Gun Sales Surge as Blue Wave and Tech Outages Supercharge Demand' - Bloomberg",
+      "news": "Can ON Semiconductor Capitalize on the Booming AI  | Navitas Stock Rises as Analysts Split on Its 800V ",
+      "catalyst": "Can ON Semiconductor Capitalize on the Booming AI Data Center Market?",
       "gap_percent": NaN,
-      "volume_ratio": 3.7,
-      "float": 93.3,
-      "short_percent": 3.0,
-      "news_count": 1,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (3.7x)",
-        "accelerating volume (3 days)"
-      ],
-      "social_score": 15,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "OPEN",
-      "name": "Opendoor Technologies Inc.",
-      "price3DaysAgo": 0.92,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 65.0,
-      "reasoning": "fresh news catalyst, high short interest (28%)",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.7x",
-        "Float: 911.4M",
-        "Short: 28%",
-        "News: 1"
-      ],
-      "news": "BC-Most Active Stocks",
-      "catalyst": "BC-Most Active Stocks",
-      "gap_percent": NaN,
-      "volume_ratio": 1.7,
-      "float": 911.4,
-      "short_percent": 27.7,
-      "news_count": 1,
+      "volume_ratio": 1.3,
+      "float": 251.2,
+      "short_percent": 20.4,
+      "news_count": 9,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -363,55 +283,15 @@
       "tier": 2,
       "momentum_indicators": [
         "accelerating volume (3 days)",
-        "high short interest (28%)"
-      ],
-      "social_score": 0,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "GAUZ",
-      "name": "Gauzy Ltd.",
-      "price3DaysAgo": 3.1,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 65.0,
-      "reasoning": "fresh news catalyst, low float",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.2x",
-        "Float: 0.2M",
-        "News: 2"
-      ],
-      "news": "12 Information Technology Stocks Moving In Tuesday | 12 Information Technology Stocks Moving In Monday'",
-      "catalyst": "12 Information Technology Stocks Moving In Tuesday's Pre-Market Session",
-      "gap_percent": NaN,
-      "volume_ratio": 1.2,
-      "float": 0.2,
-      "short_percent": 0.3,
-      "news_count": 2,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "ultra-low float (0.2M)",
-        "micro-cap (11M)"
+        "high short interest (20%)"
       ],
       "social_score": 0,
       "is_trending": false,
       "red_flags": []
     }
   ],
-  "generatedTime": "2026-12-16 01:36 AM",
-  "targetDate": "2026-12-16",
+  "generatedTime": "2026-12-17 01:36 AM",
+  "targetDate": "2026-12-17",
   "tradingStyle": "DAY_TRADING",
   "learningSystem": {
     "enabled": true,
