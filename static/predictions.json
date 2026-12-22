@@ -1,26 +1,26 @@
 {
   "predictions": [
     {
-      "ticker": "TRIB",
-      "name": "Trinity Biotech plc",
-      "price3DaysAgo": 5.48,
+      "ticker": "CRIS",
+      "name": "Curis, Inc.",
+      "price3DaysAgo": 2.6,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 95,
-      "reasoning": "6.2x volume spike, fresh news catalyst, low float, trending on social media",
+      "reasoning": "11.6x volume spike, fresh news catalyst, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 6.2x",
-        "Float: 0.5M",
-        "News: 3"
+        "Volume: 11.6x",
+        "Float: 0.8M",
+        "News: 1"
       ],
-      "news": "12 Health Care Stocks Moving In Wednesday's Pre-Ma | Why Worthington Enterprises Shares Are Trading Hig | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "12 Health Care Stocks Moving In Wednesday's Pre-Market Session",
+      "news": "Curis Announces Review of Strategic Alternatives t | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "Curis Announces Review of Strategic Alternatives to Maximize Stockholder Value and Receipt of Nasdaq",
       "gap_percent": NaN,
-      "volume_ratio": 6.2,
-      "float": 0.5,
-      "short_percent": 3.6,
-      "news_count": 3,
+      "volume_ratio": 11.6,
+      "float": 0.8,
+      "short_percent": 3.7,
+      "news_count": 1,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -33,35 +33,35 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (6.2x)",
+        "extreme volume (11.6x)",
         "accelerating volume (3 days)",
-        "ultra-low float (0.5M)"
+        "ultra-low float (0.8M)"
       ],
-      "social_score": 50,
+      "social_score": 85,
       "is_trending": true,
       "red_flags": []
     },
     {
-      "ticker": "ANNX",
-      "name": "Annexon, Inc.",
-      "price3DaysAgo": 2.77,
+      "ticker": "ONDS",
+      "name": "Ondas Inc.",
+      "price3DaysAgo": 4.68,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 95.0,
-      "reasoning": "4.3x volume spike, fresh news catalyst, high short interest (16%)",
+      "confidence": 85.0,
+      "reasoning": "fresh news catalyst, high short interest (40%)",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 4.3x",
-        "Float: 174.7M",
-        "Short: 16%",
+        "Volume: 1.6x",
+        "Float: 548.4M",
+        "Short: 40%",
         "News: 10"
       ],
-      "news": "US Stock Market Movers: Top Gainers and Biggest Lo | Top US Stock Gainers and Decliners for Today's Ses",
-      "catalyst": "US Stock Market Movers: Top Gainers and Biggest Losers for Dec. 16, 2026",
+      "news": "What Next For Ondas Stock After The Jump? | Ondas Jumps 11% as Oppenheimer Calls the Army\u2019s DZ",
+      "catalyst": "What Next For Ondas Stock After The Jump?",
       "gap_percent": NaN,
-      "volume_ratio": 4.3,
-      "float": 174.7,
-      "short_percent": 16.2,
+      "volume_ratio": 1.6,
+      "float": 548.4,
+      "short_percent": 39.6,
       "news_count": 10,
       "isPrediction": true,
       "learningWeights": {
@@ -75,35 +75,33 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (4.3x)",
         "accelerating volume (3 days)",
-        "micro-cap (294M)"
+        "high short interest (40%)"
       ],
-      "social_score": 15,
+      "social_score": 0,
       "is_trending": false,
       "red_flags": []
     },
     {
-      "ticker": "AMOD",
-      "name": "Alpha Modus Holdings, Inc.",
-      "price3DaysAgo": 0.05,
+      "ticker": "DGNX",
+      "name": "Diginex Limited",
+      "price3DaysAgo": 5.7,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 90.0,
-      "reasoning": "17.7x volume spike, fresh news catalyst, trending on social media",
+      "confidence": 75.0,
+      "reasoning": "\u26a0\ufe0f Very high 32.6x volume, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 17.7x",
-        "Float: 53.8M",
-        "News: 3"
+        "Volume: 32.6x",
+        "Float: 1.6M"
       ],
-      "news": "After-Hours Stock Movers: Largest Gainers and Lose | Most Active US Stocks: OLB, AMOD and BZAI Lead Tod | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "After-Hours Stock Movers: Largest Gainers and Losers From Today's Session",
+      "news": "Gap: nan%, Vol: 32.6x | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 17.7,
-      "float": 53.8,
-      "short_percent": 1.0,
-      "news_count": 3,
+      "volume_ratio": 32.6,
+      "float": 1.6,
+      "short_percent": 1.7,
+      "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -116,7 +114,49 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (17.7x)",
+        "extreme volume (32.6x)",
+        "ultra-low float (1.6M)",
+        "micro-cap (48M)"
+      ],
+      "social_score": 85,
+      "is_trending": true,
+      "red_flags": [
+        "\u26a0\ufe0f Very high volume - proceed with caution"
+      ]
+    },
+    {
+      "ticker": "LNOK",
+      "name": "Defiance Daily Target 2x Long NOK ETF",
+      "price3DaysAgo": 9.24,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 75.0,
+      "reasoning": "11.2x volume spike, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 11.2x",
+        "Float: 1000.0M"
+      ],
+      "news": "Gap: nan%, Vol: 11.2x | \ud83d\udd25 Trending based on moderate_activity",
+      "catalyst": "Technical setup",
+      "gap_percent": NaN,
+      "volume_ratio": 11.2,
+      "float": 1000.0,
+      "short_percent": 0,
+      "news_count": 0,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (11.2x)",
         "accelerating volume (3 days)"
       ],
       "social_score": 40,
@@ -124,25 +164,24 @@
       "red_flags": []
     },
     {
-      "ticker": "OMSW",
-      "name": "Ohmyswift Limited",
-      "price3DaysAgo": 1.04,
+      "ticker": "SNWV",
+      "name": "SANUWAVE Health, Inc.",
+      "price3DaysAgo": 1.15,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 80.0,
-      "reasoning": "elevated volume, low float",
+      "confidence": 65.0,
+      "reasoning": "low float",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 2.6x",
-        "Float: 0.5M",
-        "Short: 12%"
+        "Volume: 1.8x",
+        "Float: 7.0M"
       ],
-      "news": "Gap: nan%, Vol: 2.6x",
+      "news": "Gap: nan%, Vol: 1.8x",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 2.6,
-      "float": 0.5,
-      "short_percent": 12.4,
+      "volume_ratio": 1.8,
+      "float": 7.0,
+      "short_percent": 2.8,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -157,33 +196,33 @@
       "tier": 2,
       "momentum_indicators": [
         "accelerating volume (3 days)",
-        "squeeze setup (float 0.5M + 12% short)",
-        "ultra-low float (0.5M)",
-        "micro-cap (21M)"
+        "ultra-low float (7.0M)",
+        "micro-cap (12M)"
       ],
-      "social_score": 10,
+      "social_score": 0,
       "is_trending": false,
       "red_flags": []
     },
     {
-      "ticker": "TMCR",
-      "name": "The Metals Royalty Company Inc.",
-      "price3DaysAgo": 1.33,
+      "ticker": "TE",
+      "name": "T1 Energy Inc.",
+      "price3DaysAgo": 0.74,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 80.0,
-      "reasoning": "5.0x volume spike, trending on social media",
+      "confidence": 55.0,
+      "reasoning": "high short interest (36%)",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 5.0x",
-        "Float: 21.6M"
+        "Volume: 1.5x",
+        "Float: 207.8M",
+        "Short: 36%"
       ],
-      "news": "Gap: nan%, Vol: 5.0x | \ud83d\udd25 Trending based on elevated_activity",
+      "news": "Gap: nan%, Vol: 1.5x",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 5.0,
-      "float": 21.6,
-      "short_percent": 0.5,
+      "volume_ratio": 1.5,
+      "float": 207.8,
+      "short_percent": 35.6,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -197,101 +236,16 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (5.0x)",
-        "micro-cap (133M)"
-      ],
-      "social_score": 25,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "CSAI",
-      "name": "Cloudastructure Inc.",
-      "price3DaysAgo": 0.38,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 75.0,
-      "reasoning": "\u26a0\ufe0f EXTREME 71.0x volume (SUSPICIOUS), fresh news catalyst, low float, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 71.0x",
-        "Float: 1.2M",
-        "Short: 10%",
-        "News: 4"
-      ],
-      "news": "After-Hours Stock Movers: Largest Gainers and Lose | US Stock Market Movers: Top Gainers and Biggest Lo | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "After-Hours Stock Movers: Largest Gainers and Losers From Today's Session",
-      "gap_percent": NaN,
-      "volume_ratio": 71.0,
-      "float": 1.2,
-      "short_percent": 10.3,
-      "news_count": 4,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (71.0x)",
-        "squeeze setup (float 1.2M + 10% short)",
-        "ultra-low float (1.2M)"
-      ],
-      "social_score": 65,
-      "is_trending": true,
-      "red_flags": [
-        "\u26a0\ufe0f EXTREME VOLUME - likely already moved or pump"
-      ]
-    },
-    {
-      "ticker": "NVTS",
-      "name": "Navitas Semiconductor Corporation",
-      "price3DaysAgo": 6.68,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 75.0,
-      "reasoning": "fresh news catalyst, high short interest (20%)",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.3x",
-        "Float: 251.2M",
-        "Short: 20%",
-        "News: 9"
-      ],
-      "news": "Can ON Semiconductor Capitalize on the Booming AI  | Navitas Stock Rises as Analysts Split on Its 800V ",
-      "catalyst": "Can ON Semiconductor Capitalize on the Booming AI Data Center Market?",
-      "gap_percent": NaN,
-      "volume_ratio": 1.3,
-      "float": 251.2,
-      "short_percent": 20.4,
-      "news_count": 9,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "accelerating volume (3 days)",
-        "high short interest (20%)"
+        "high short interest (36%)",
+        "micro-cap (224M)"
       ],
       "social_score": 0,
       "is_trending": false,
       "red_flags": []
     }
   ],
-  "generatedTime": "2026-12-17 01:36 AM",
-  "targetDate": "2026-12-17",
+  "generatedTime": "2026-12-22 01:35 AM",
+  "targetDate": "2026-12-22",
   "tradingStyle": "DAY_TRADING",
   "learningSystem": {
     "enabled": true,
