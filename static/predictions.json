@@ -1,276 +1,25 @@
 {
   "predictions": [
     {
-      "ticker": "SXTP",
-      "name": "60 Degrees Pharmaceuticals, Inc.",
-      "price3DaysAgo": 1.23,
+      "ticker": "BENF",
+      "name": "Beneficient",
+      "price3DaysAgo": 0.58,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 95,
-      "reasoning": "6.9x volume spike, fresh news catalyst, low float, trending on social media",
+      "reasoning": "3.3x volume spike, low float, high short interest (25%), trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 6.9x",
-        "Float: 0.5M",
-        "News: 3"
+        "Volume: 3.3x",
+        "Float: 5.0M",
+        "Short: 25%"
       ],
-      "news": "Premarket Stock Movers on December 22, 2026: Gaine | 60 Degrees Pharmaceuticals Announces Pricing of Up | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Premarket Stock Movers on December 22, 2026: Gainers and Decliners",
-      "gap_percent": NaN,
-      "volume_ratio": 6.9,
-      "float": 0.5,
-      "short_percent": 2.8,
-      "news_count": 3,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (6.9x)",
-        "accelerating volume (3 days)",
-        "ultra-low float (0.5M)"
-      ],
-      "social_score": 50,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "VBIO",
-      "name": "Valion Bio, Inc.",
-      "price3DaysAgo": 1.45,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "elevated volume, fresh news catalyst, low float",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 2.6x",
-        "Float: 0.6M",
-        "Short: 12%",
-        "News: 7"
-      ],
-      "news": "Premarket Stock Movers on December 22, 2026: Gaine | Nasdaq Down 300 Points; Paychex Shares Gain After ",
-      "catalyst": "Premarket Stock Movers on December 22, 2026: Gainers and Decliners",
-      "gap_percent": NaN,
-      "volume_ratio": 2.6,
-      "float": 0.6,
-      "short_percent": 11.6,
-      "news_count": 7,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "accelerating volume (3 days)",
-        "squeeze setup (float 0.6M + 12% short)",
-        "ultra-low float (0.6M)"
-      ],
-      "social_score": 10,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "SOC",
-      "name": "Sable Offshore Corp.",
-      "price3DaysAgo": 0.46,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95.0,
-      "reasoning": "16.1x volume spike, fresh news catalyst, high short interest (38%), trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 16.1x",
-        "Float: 124.7M",
-        "Short: 38%",
-        "News: 1"
-      ],
-      "news": "Sable Offshore Corp. Announces Approximately $102  | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Sable Offshore Corp. Announces Approximately $102 Million Private Placement, $91 Million Near-Term D",
-      "gap_percent": NaN,
-      "volume_ratio": 16.1,
-      "float": 124.7,
-      "short_percent": 37.8,
-      "news_count": 1,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (16.1x)",
-        "high short interest (38%)",
-        "micro-cap (133M)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "SRFM",
-      "name": "Surf Air Mobility Inc.",
-      "price3DaysAgo": 0.44,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95.0,
-      "reasoning": "17.0x volume spike, fresh news catalyst, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 17.0x",
-        "Float: 116.2M",
-        "Short: 12%",
-        "News: 5"
-      ],
-      "news": "Premarket Stock Movers on December 22, 2026: Gaine | Surf Air Mobility Inc. Announces SurfOS Enterprise | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "Premarket Stock Movers on December 22, 2026: Gainers and Decliners",
-      "gap_percent": NaN,
-      "volume_ratio": 17.0,
-      "float": 116.2,
-      "short_percent": 11.6,
-      "news_count": 5,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (17.0x)",
-        "micro-cap (69M)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "MEDS",
-      "name": "DataMEDS AI, Inc.",
-      "price3DaysAgo": 0.95,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 90.0,
-      "reasoning": "elevated volume, fresh news catalyst, low float, high short interest (21%)",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 2.4x",
-        "Float: 3.8M",
-        "Short: 21%",
-        "News: 2"
-      ],
-      "news": "DataMEDS AI Restructures MD Healthcare Transaction | 12 Health Care Stocks Moving In Monday's After-Mar",
-      "catalyst": "DataMEDS AI Restructures MD Healthcare Transaction to Acquire Healthcare Stat Homecare Division",
-      "gap_percent": NaN,
-      "volume_ratio": 2.4,
-      "float": 3.8,
-      "short_percent": 21.0,
-      "news_count": 2,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "accelerating volume (3 days)",
-        "squeeze setup (float 3.8M + 21% short)",
-        "ultra-low float (3.8M)",
-        "high short interest (21%)"
-      ],
-      "social_score": 10,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "HAIN",
-      "name": "The Hain Celestial Group, Inc.",
-      "price3DaysAgo": 0.07,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 65.0,
-      "reasoning": "\u26a0\ufe0f Very high 42.5x volume, fresh news catalyst, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 42.5x",
-        "Float: 61.6M",
-        "Short: 6%",
-        "News: 1"
-      ],
-      "news": "BC-Most Active Stocks | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "BC-Most Active Stocks",
-      "gap_percent": NaN,
-      "volume_ratio": 42.5,
-      "float": 61.6,
-      "short_percent": 6.3,
-      "news_count": 1,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (42.5x)",
-        "micro-cap (10M)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": [
-        "\u26a0\ufe0f Very high volume - proceed with caution"
-      ]
-    },
-    {
-      "ticker": "INCR",
-      "name": "InterCure Ltd.",
-      "price3DaysAgo": 2.94,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 60.0,
-      "reasoning": "low float",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.3x",
-        "Float: 6.7M"
-      ],
-      "news": "Gap: nan%, Vol: 1.3x",
+      "news": "Gap: nan%, Vol: 3.3x | \ud83d\udd25 Trending based on elevated_activity",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 1.3,
-      "float": 6.7,
-      "short_percent": 0.1,
+      "volume_ratio": 3.3,
+      "float": 5.0,
+      "short_percent": 25.3,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -284,17 +33,263 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "accelerating volume (3 days)",
-        "ultra-low float (6.7M)",
-        "micro-cap (40M)"
+        "extreme volume (3.3x)",
+        "squeeze setup (float 5.0M + 25% short)",
+        "ultra-low float (5.0M)",
+        "high short interest (25%)",
+        "micro-cap (14M)"
       ],
-      "social_score": 0,
+      "social_score": 40,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "HTCR",
+      "name": "HeartCore Enterprises, Inc.",
+      "price3DaysAgo": 1.1,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 95,
+      "reasoning": "12.6x volume spike, fresh news catalyst, low float, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 12.6x",
+        "Float: 0.7M",
+        "News: 7"
+      ],
+      "news": "Top Midday Gainers | Premarket Stock Movers for Dec. 23: Gainers and Lo | \ud83d\udd25 Trending based on high_activity",
+      "catalyst": "Top Midday Gainers",
+      "gap_percent": NaN,
+      "volume_ratio": 12.6,
+      "float": 0.7,
+      "short_percent": 2.4,
+      "news_count": 7,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (12.6x)",
+        "accelerating volume (3 days)",
+        "ultra-low float (0.7M)"
+      ],
+      "social_score": 85,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "CRML",
+      "name": "Critical Metals Corp.",
+      "price3DaysAgo": 2.52,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 95,
+      "reasoning": "5.5x volume spike, fresh news catalyst, high short interest (17%), trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 5.5x",
+        "Float: 70.6M",
+        "Short: 17%",
+        "News: 10"
+      ],
+      "news": "Critical Metals (CRML) Plans Velta Divestment For  | Update: US Equity Indexes Rise as Trump Admin Exte | \ud83d\udd25 Trending based on elevated_activity",
+      "catalyst": "Critical Metals (CRML) Plans Velta Divestment For $31.5 Million",
+      "gap_percent": NaN,
+      "volume_ratio": 5.5,
+      "float": 70.6,
+      "short_percent": 16.7,
+      "news_count": 10,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (5.5x)",
+        "accelerating volume (3 days)"
+      ],
+      "social_score": 25,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "VRAX",
+      "name": "Virax Biolabs Group Limited",
+      "price3DaysAgo": 0.37,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 95.0,
+      "reasoning": "4.2x volume spike, fresh news catalyst, low float, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 4.2x",
+        "Float: 1.1M",
+        "News: 2"
+      ],
+      "news": "Premarket Stock Movers on December 22, 2026: Gaine | Why Amrize Shares Are Trading Higher By Around 5%; | \ud83d\udd25 Trending based on elevated_activity",
+      "catalyst": "Premarket Stock Movers on December 22, 2026: Gainers and Decliners",
+      "gap_percent": NaN,
+      "volume_ratio": 4.2,
+      "float": 1.1,
+      "short_percent": 2.1,
+      "news_count": 2,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (4.2x)",
+        "ultra-low float (1.1M)"
+      ],
+      "social_score": 40,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "VHC",
+      "name": "VirnetX Holding Corporation",
+      "price3DaysAgo": 9.35,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 90.0,
+      "reasoning": "3.5x volume spike, low float, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 3.5x",
+        "Float: 3.6M"
+      ],
+      "news": "Gap: nan%, Vol: 3.5x | \ud83d\udd25 Trending based on elevated_activity",
+      "catalyst": "Technical setup",
+      "gap_percent": NaN,
+      "volume_ratio": 3.5,
+      "float": 3.6,
+      "short_percent": 3.8,
+      "news_count": 0,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (3.5x)",
+        "ultra-low float (3.6M)",
+        "micro-cap (38M)"
+      ],
+      "social_score": 40,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "GPRO",
+      "name": "GoPro, Inc.",
+      "price3DaysAgo": 0.47,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 90.0,
+      "reasoning": "19.1x volume spike, fresh news catalyst, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 19.1x",
+        "Float: 169.0M",
+        "Short: 15%",
+        "News: 1"
+      ],
+      "news": "BC-Most Active Stocks | \ud83d\udd25 Trending based on moderate_activity",
+      "catalyst": "BC-Most Active Stocks",
+      "gap_percent": NaN,
+      "volume_ratio": 19.1,
+      "float": 169.0,
+      "short_percent": 14.9,
+      "news_count": 1,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (19.1x)",
+        "micro-cap (161M)"
+      ],
+      "social_score": 40,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "USAR",
+      "name": "USA Rare Earth, Inc.",
+      "price3DaysAgo": 5.58,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 90.0,
+      "reasoning": "4.3x volume spike, fresh news catalyst, high short interest (19%)",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 4.3x",
+        "Float: 293.3M",
+        "Short: 19%",
+        "News: 10"
+      ],
+      "news": "MP, USAR, CRML  Rise As China Reportedly Weighs Br | Reuters Cites U.S. Defense Official Saying Pentago",
+      "catalyst": "MP, USAR, CRML  Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Includin",
+      "gap_percent": NaN,
+      "volume_ratio": 4.3,
+      "float": 293.3,
+      "short_percent": 18.6,
+      "news_count": 10,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (4.3x)",
+        "accelerating volume (3 days)"
+      ],
+      "social_score": 15,
       "is_trending": false,
       "red_flags": []
     }
   ],
-  "generatedTime": "2026-12-23 01:36 AM",
-  "targetDate": "2026-12-23",
+  "generatedTime": "2026-12-24 01:35 AM",
+  "targetDate": "2026-12-24",
   "tradingStyle": "DAY_TRADING",
   "learningSystem": {
     "enabled": true,
