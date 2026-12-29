@@ -1,25 +1,24 @@
 {
   "predictions": [
     {
-      "ticker": "BENF",
-      "name": "Beneficient",
-      "price3DaysAgo": 0.58,
+      "ticker": "UCAR",
+      "name": "U Power Limited",
+      "price3DaysAgo": 4.05,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 95,
-      "reasoning": "3.3x volume spike, low float, high short interest (25%), trending on social media",
+      "reasoning": "16.7x volume spike, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 3.3x",
-        "Float: 5.0M",
-        "Short: 25%"
+        "Volume: 16.7x",
+        "Float: 1.2M"
       ],
-      "news": "Gap: nan%, Vol: 3.3x | \ud83d\udd25 Trending based on elevated_activity",
+      "news": "Gap: nan%, Vol: 16.7x | \ud83d\udd25 Trending based on high_activity",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 3.3,
-      "float": 5.0,
-      "short_percent": 25.3,
+      "volume_ratio": 16.7,
+      "float": 1.2,
+      "short_percent": 0.6,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -33,157 +32,34 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (3.3x)",
-        "squeeze setup (float 5.0M + 25% short)",
-        "ultra-low float (5.0M)",
-        "high short interest (25%)",
-        "micro-cap (14M)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "HTCR",
-      "name": "HeartCore Enterprises, Inc.",
-      "price3DaysAgo": 1.1,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95,
-      "reasoning": "12.6x volume spike, fresh news catalyst, low float, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 12.6x",
-        "Float: 0.7M",
-        "News: 7"
-      ],
-      "news": "Top Midday Gainers | Premarket Stock Movers for Dec. 23: Gainers and Lo | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "Top Midday Gainers",
-      "gap_percent": NaN,
-      "volume_ratio": 12.6,
-      "float": 0.7,
-      "short_percent": 2.4,
-      "news_count": 7,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (12.6x)",
+        "extreme volume (16.7x)",
         "accelerating volume (3 days)",
-        "ultra-low float (0.7M)"
+        "ultra-low float (1.2M)",
+        "micro-cap (12M)"
       ],
       "social_score": 85,
       "is_trending": true,
       "red_flags": []
     },
     {
-      "ticker": "CRML",
-      "name": "Critical Metals Corp.",
-      "price3DaysAgo": 2.52,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
+      "ticker": "IDXG",
+      "name": "Interpace Biosciences, Inc.",
+      "price3DaysAgo": 4.48,
+      "priceToday": 4.5,
+      "predictedMove": "+8% (Moderate)",
       "confidence": 95,
-      "reasoning": "5.5x volume spike, fresh news catalyst, high short interest (17%), trending on social media",
+      "reasoning": "6.0x volume spike, low float, trending on social media",
       "keyFactors": [
-        "Gap: nan%",
-        "Volume: 5.5x",
-        "Float: 70.6M",
-        "Short: 17%",
-        "News: 10"
+        "Gap: 0.4%",
+        "Volume: 6.0x",
+        "Float: 0.9M"
       ],
-      "news": "Critical Metals (CRML) Plans Velta Divestment For  | Update: US Equity Indexes Rise as Trump Admin Exte | \ud83d\udd25 Trending based on elevated_activity",
-      "catalyst": "Critical Metals (CRML) Plans Velta Divestment For $31.5 Million",
-      "gap_percent": NaN,
-      "volume_ratio": 5.5,
-      "float": 70.6,
-      "short_percent": 16.7,
-      "news_count": 10,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (5.5x)",
-        "accelerating volume (3 days)"
-      ],
-      "social_score": 25,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "VRAX",
-      "name": "Virax Biolabs Group Limited",
-      "price3DaysAgo": 0.37,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 95.0,
-      "reasoning": "4.2x volume spike, fresh news catalyst, low float, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 4.2x",
-        "Float: 1.1M",
-        "News: 2"
-      ],
-      "news": "Premarket Stock Movers on December 22, 2026: Gaine | Why Amrize Shares Are Trading Higher By Around 5%; | \ud83d\udd25 Trending based on elevated_activity",
-      "catalyst": "Premarket Stock Movers on December 22, 2026: Gainers and Decliners",
-      "gap_percent": NaN,
-      "volume_ratio": 4.2,
-      "float": 1.1,
-      "short_percent": 2.1,
-      "news_count": 2,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (4.2x)",
-        "ultra-low float (1.1M)"
-      ],
-      "social_score": 40,
-      "is_trending": true,
-      "red_flags": []
-    },
-    {
-      "ticker": "VHC",
-      "name": "VirnetX Holding Corporation",
-      "price3DaysAgo": 9.35,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 90.0,
-      "reasoning": "3.5x volume spike, low float, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 3.5x",
-        "Float: 3.6M"
-      ],
-      "news": "Gap: nan%, Vol: 3.5x | \ud83d\udd25 Trending based on elevated_activity",
+      "news": "Gap: 0.4%, Vol: 6.0x | \ud83d\udd25 Trending based on moderate_activity",
       "catalyst": "Technical setup",
-      "gap_percent": NaN,
-      "volume_ratio": 3.5,
-      "float": 3.6,
-      "short_percent": 3.8,
+      "gap_percent": 0.4,
+      "volume_ratio": 6.0,
+      "float": 0.9,
+      "short_percent": 1.2,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -197,9 +73,90 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (3.5x)",
-        "ultra-low float (3.6M)",
-        "micro-cap (38M)"
+        "extreme volume (6.0x)",
+        "accelerating volume (3 days)",
+        "ultra-low float (0.9M)",
+        "micro-cap (27M)"
+      ],
+      "social_score": 50,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "BMNM",
+      "name": "Bimini Capital Management, Inc.",
+      "price3DaysAgo": 2.64,
+      "priceToday": 2.65,
+      "predictedMove": "+6% (Moderate)",
+      "confidence": 90.0,
+      "reasoning": "4.0x volume spike, low float, trending on social media",
+      "keyFactors": [
+        "Gap: 0.4%",
+        "Volume: 4.0x",
+        "Float: 5.3M"
+      ],
+      "news": "Gap: 0.4%, Vol: 4.0x | \ud83d\udd25 Trending based on elevated_activity",
+      "catalyst": "Technical setup",
+      "gap_percent": 0.4,
+      "volume_ratio": 4.0,
+      "float": 5.3,
+      "short_percent": 0,
+      "news_count": 0,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (4.0x)",
+        "ultra-low float (5.3M)",
+        "micro-cap (26M)"
+      ],
+      "social_score": 40,
+      "is_trending": true,
+      "red_flags": []
+    },
+    {
+      "ticker": "GROV",
+      "name": "Grove Collaborative Holdings, Inc.",
+      "price3DaysAgo": 0.37,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 90.0,
+      "reasoning": "10.2x volume spike, trending on social media",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 10.2x",
+        "Float: 26.2M",
+        "Short: 9%"
+      ],
+      "news": "Gap: nan%, Vol: 10.2x | \ud83d\udd25 Trending based on moderate_activity",
+      "catalyst": "Technical setup",
+      "gap_percent": NaN,
+      "volume_ratio": 10.2,
+      "float": 26.2,
+      "short_percent": 8.9,
+      "news_count": 0,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "extreme volume (10.2x)",
+        "micro-cap (13M)"
       ],
       "social_score": 40,
       "is_trending": true,
@@ -208,24 +165,24 @@
     {
       "ticker": "GPRO",
       "name": "GoPro, Inc.",
-      "price3DaysAgo": 0.47,
+      "price3DaysAgo": 0.71,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 90.0,
-      "reasoning": "19.1x volume spike, fresh news catalyst, trending on social media",
+      "confidence": 75.0,
+      "reasoning": "3.9x volume spike, fresh news catalyst",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 19.1x",
+        "Volume: 3.9x",
         "Float: 169.0M",
-        "Short: 15%",
+        "Short: 14%",
         "News: 1"
       ],
-      "news": "BC-Most Active Stocks | \ud83d\udd25 Trending based on moderate_activity",
-      "catalyst": "BC-Most Active Stocks",
+      "news": "Premarket Movers on Dec. 28: Australian Oilseeds L",
+      "catalyst": "Premarket Movers on Dec. 28: Australian Oilseeds Leads Gainers, RETO Leads Decliners",
       "gap_percent": NaN,
-      "volume_ratio": 19.1,
+      "volume_ratio": 3.9,
       "float": 169.0,
-      "short_percent": 14.9,
+      "short_percent": 13.9,
       "news_count": 1,
       "isPrediction": true,
       "learningWeights": {
@@ -239,35 +196,35 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (19.1x)",
-        "micro-cap (161M)"
+        "extreme volume (3.9x)",
+        "micro-cap (198M)"
       ],
-      "social_score": 40,
-      "is_trending": true,
+      "social_score": 15,
+      "is_trending": false,
       "red_flags": []
     },
     {
-      "ticker": "USAR",
-      "name": "USA Rare Earth, Inc.",
-      "price3DaysAgo": 5.58,
+      "ticker": "XRX",
+      "name": "Xerox Holdings Corporation",
+      "price3DaysAgo": 1.31,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 90.0,
-      "reasoning": "4.3x volume spike, fresh news catalyst, high short interest (19%)",
+      "confidence": 65.0,
+      "reasoning": "fresh news catalyst, high short interest (43%)",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 4.3x",
-        "Float: 293.3M",
-        "Short: 19%",
-        "News: 10"
+        "Volume: 1.5x",
+        "Float: 121.3M",
+        "Short: 43%",
+        "News: 1"
       ],
-      "news": "MP, USAR, CRML  Rise As China Reportedly Weighs Br | Reuters Cites U.S. Defense Official Saying Pentago",
-      "catalyst": "MP, USAR, CRML  Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Includin",
+      "news": "BC-Most Active Stocks",
+      "catalyst": "BC-Most Active Stocks",
       "gap_percent": NaN,
-      "volume_ratio": 4.3,
-      "float": 293.3,
-      "short_percent": 18.6,
-      "news_count": 10,
+      "volume_ratio": 1.5,
+      "float": 121.3,
+      "short_percent": 42.9,
+      "news_count": 1,
       "isPrediction": true,
       "learningWeights": {
         "gap_weight": 1.0,
@@ -280,16 +237,57 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (4.3x)",
-        "accelerating volume (3 days)"
+        "accelerating volume (3 days)",
+        "high short interest (43%)",
+        "micro-cap (249M)"
       ],
-      "social_score": 15,
+      "social_score": 0,
+      "is_trending": false,
+      "red_flags": []
+    },
+    {
+      "ticker": "TE",
+      "name": "T1 Energy Inc.",
+      "price3DaysAgo": 0.53,
+      "priceToday": NaN,
+      "predictedMove": "+nan%",
+      "confidence": 60.0,
+      "reasoning": "high short interest (35%)",
+      "keyFactors": [
+        "Gap: nan%",
+        "Volume: 2.0x",
+        "Float: 207.8M",
+        "Short: 35%"
+      ],
+      "news": "Gap: nan%, Vol: 2.0x",
+      "catalyst": "Technical setup",
+      "gap_percent": NaN,
+      "volume_ratio": 2.0,
+      "float": 207.8,
+      "short_percent": 35.4,
+      "news_count": 0,
+      "isPrediction": true,
+      "learningWeights": {
+        "gap_weight": 1.0,
+        "volume_weight": 1.0,
+        "news_weight": 1.0,
+        "float_weight": 1.0,
+        "short_weight": 1.0,
+        "sentiment_weight": 1.0,
+        "social_weight": 1.0
+      },
+      "tier": 2,
+      "momentum_indicators": [
+        "high short interest (35%)",
+        "micro-cap (198M)"
+      ],
+      "social_score": 0,
       "is_trending": false,
       "red_flags": []
     }
   ],
-  "generatedTime": "2026-12-24 01:35 AM",
-  "targetDate": "2026-12-24",
+  "generatedTime": "2026-12-29 01:36 AM",
+  "targetDate": "2026-12-29",
   "tradingStyle": "DAY_TRADING",
   "learningSystem": {
     "enabled": true,
