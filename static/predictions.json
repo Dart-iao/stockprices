@@ -1,24 +1,25 @@
 {
   "predictions": [
     {
-      "ticker": "WTF",
-      "name": "Waton Financial Limited",
-      "price3DaysAgo": 0.73,
+      "ticker": "DWTX",
+      "name": "Dogwood Therapeutics, Inc.",
+      "price3DaysAgo": 0.58,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 95,
-      "reasoning": "5.4x volume spike, low float, trending on social media",
+      "reasoning": "8.1x volume spike, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 5.4x",
-        "Float: 6.3M"
+        "Volume: 8.1x",
+        "Float: 3.2M",
+        "Short: 11%"
       ],
-      "news": "Gap: nan%, Vol: 5.4x | \ud83d\udd25 Trending based on moderate_activity",
+      "news": "Gap: nan%, Vol: 8.1x | \ud83d\udd25 Trending based on moderate_activity",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 5.4,
-      "float": 6.3,
-      "short_percent": 2.3,
+      "volume_ratio": 8.1,
+      "float": 3.2,
+      "short_percent": 10.7,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -32,33 +33,35 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (5.4x)",
-        "ultra-low float (6.3M)",
-        "micro-cap (77M)"
+        "extreme volume (8.1x)",
+        "accelerating volume (3 days)",
+        "squeeze setup (float 3.2M + 11% short)",
+        "ultra-low float (3.2M)",
+        "micro-cap (29M)"
       ],
       "social_score": 50,
       "is_trending": true,
       "red_flags": []
     },
     {
-      "ticker": "ELPW",
-      "name": "Elong Power Holding Limited",
-      "price3DaysAgo": 0.78,
+      "ticker": "LXEH",
+      "name": "Lixiang Education Holding Co., Ltd.",
+      "price3DaysAgo": 2.61,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 90.0,
-      "reasoning": "3.9x volume spike, low float, trending on social media",
+      "reasoning": "4.4x volume spike, low float, trending on social media",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 3.9x",
-        "Float: 0.1M"
+        "Volume: 4.4x",
+        "Float: 1.5M"
       ],
-      "news": "Gap: nan%, Vol: 3.9x | \ud83d\udd25 Trending based on elevated_activity",
+      "news": "Gap: nan%, Vol: 4.4x | \ud83d\udd25 Trending based on elevated_activity",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 3.9,
-      "float": 0.1,
-      "short_percent": 3.8,
+      "volume_ratio": 4.4,
+      "float": 1.5,
+      "short_percent": 0.0,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -72,157 +75,33 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "extreme volume (3.9x)",
-        "ultra-low float (0.1M)"
+        "extreme volume (4.4x)",
+        "ultra-low float (1.5M)",
+        "micro-cap (25M)"
       ],
       "social_score": 40,
       "is_trending": true,
       "red_flags": []
     },
     {
-      "ticker": "UWMC",
-      "name": "UWM Holdings Corporation",
-      "price3DaysAgo": 1.02,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 80.0,
-      "reasoning": "4.3x volume spike, fresh news catalyst, high short interest (30%)",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 4.3x",
-        "Float: 291.3M",
-        "Short: 30%",
-        "News: 1"
-      ],
-      "news": "Stock Market Today, Dec. 28: UWM Holdings Rises bu",
-      "catalyst": "Stock Market Today, Dec. 28: UWM Holdings Rises but Remains Down 90% Since Its IPO. Could Lower Mort",
-      "gap_percent": NaN,
-      "volume_ratio": 4.3,
-      "float": 291.3,
-      "short_percent": 29.5,
-      "news_count": 1,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (4.3x)",
-        "accelerating volume (3 days)",
-        "high short interest (30%)"
-      ],
-      "social_score": 15,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "USAR",
-      "name": "USA Rare Earth, Inc.",
-      "price3DaysAgo": 6.89,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 80.0,
-      "reasoning": "fresh news catalyst, high short interest (27%)",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.4x",
-        "Float: 293.3M",
-        "Short: 27%",
-        "News: 10"
-      ],
-      "news": "USA Rare Earth stock rallies despite steep Wall St | Why USA Rare Earth Stock Is Gaining Today",
-      "catalyst": "USA Rare Earth stock rallies despite steep Wall Street target cuts",
-      "gap_percent": NaN,
-      "volume_ratio": 1.4,
-      "float": 293.3,
-      "short_percent": 27.1,
-      "news_count": 10,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "accelerating volume (3 days)",
-        "high short interest (27%)"
-      ],
-      "social_score": 0,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "XRX",
-      "name": "Xerox Holdings Corporation",
-      "price3DaysAgo": 1.77,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 75.0,
-      "reasoning": "fresh news catalyst, high short interest (43%)",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.6x",
-        "Float: 121.3M",
-        "Short: 43%",
-        "News: 6"
-      ],
-      "news": "Why Is Xerox Stock Soaring Again Tuesday? | Why IonQ Shares Are Trading Higher By Over 5%; Her",
-      "catalyst": "Why Is Xerox Stock Soaring Again Tuesday?",
-      "gap_percent": NaN,
-      "volume_ratio": 1.6,
-      "float": 121.3,
-      "short_percent": 42.9,
-      "news_count": 6,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "accelerating volume (3 days)",
-        "high short interest (43%)",
-        "micro-cap (216M)"
-      ],
-      "social_score": 0,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "QH",
-      "name": "Quhuo Limited",
-      "price3DaysAgo": 3.71,
+      "ticker": "CRVO",
+      "name": "CervoMed Inc.",
+      "price3DaysAgo": 1.57,
       "priceToday": NaN,
       "predictedMove": "+nan%",
       "confidence": 70.0,
       "reasoning": "elevated volume, low float",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 2.8x",
-        "Float: 2.7M"
+        "Volume: 2.4x",
+        "Float: 9.5M"
       ],
-      "news": "Gap: nan%, Vol: 2.8x",
+      "news": "Gap: nan%, Vol: 2.4x",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 2.8,
-      "float": 2.7,
-      "short_percent": 0.2,
+      "volume_ratio": 2.4,
+      "float": 9.5,
+      "short_percent": 4.6,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -236,33 +115,32 @@
       },
       "tier": 2,
       "momentum_indicators": [
-        "accelerating volume (3 days)",
-        "ultra-low float (2.7M)"
+        "ultra-low float (9.5M)",
+        "micro-cap (25M)"
       ],
       "social_score": 10,
       "is_trending": false,
       "red_flags": []
     },
     {
-      "ticker": "ONCO",
-      "name": "Onconetix, Inc.",
-      "price3DaysAgo": 0.87,
+      "ticker": "AIRG",
+      "name": "Airgain, Inc.",
+      "price3DaysAgo": 3.39,
       "priceToday": NaN,
       "predictedMove": "+nan%",
-      "confidence": 70.0,
+      "confidence": 55.0,
       "reasoning": "low float",
       "keyFactors": [
         "Gap: nan%",
-        "Volume: 1.9x",
-        "Float: 0.8M",
-        "Short: 8%"
+        "Volume: 1.6x",
+        "Float: 10.7M"
       ],
-      "news": "Gap: nan%, Vol: 1.9x",
+      "news": "Gap: nan%, Vol: 1.6x",
       "catalyst": "Technical setup",
       "gap_percent": NaN,
-      "volume_ratio": 1.9,
-      "float": 0.8,
-      "short_percent": 7.9,
+      "volume_ratio": 1.6,
+      "float": 10.7,
+      "short_percent": 1.3,
       "news_count": 0,
       "isPrediction": true,
       "learningWeights": {
@@ -277,139 +155,15 @@
       "tier": 2,
       "momentum_indicators": [
         "accelerating volume (3 days)",
-        "ultra-low float (0.8M)"
-      ],
-      "social_score": 0,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "BGIN",
-      "name": "Bgin Blockchain Limited",
-      "price3DaysAgo": 6.62,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 65.0,
-      "reasoning": "high short interest (16%)",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.9x",
-        "Float: 43.4M",
-        "Short: 16%"
-      ],
-      "news": "Gap: nan%, Vol: 1.9x",
-      "catalyst": "Technical setup",
-      "gap_percent": NaN,
-      "volume_ratio": 1.9,
-      "float": 43.4,
-      "short_percent": 16.5,
-      "news_count": 0,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "accelerating volume (3 days)",
-        "squeeze setup (float 43.4M + 16% short)"
-      ],
-      "social_score": 0,
-      "is_trending": false,
-      "red_flags": []
-    },
-    {
-      "ticker": "LNKS",
-      "name": "Linkers Industries Limited",
-      "price3DaysAgo": 0.62,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 65.0,
-      "reasoning": "\u26a0\ufe0f EXTREME 51.9x volume (SUSPICIOUS), fresh news catalyst, low float, trending on social media",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 51.9x",
-        "Float: 1.5M",
-        "Short: 8%",
-        "News: 1"
-      ],
-      "news": "After-Hours Movers: Postmarket Gainers and Losers  | \ud83d\udd25 Trending based on high_activity",
-      "catalyst": "After-Hours Movers: Postmarket Gainers and Losers Following Today's U.S. Session",
-      "gap_percent": NaN,
-      "volume_ratio": 51.9,
-      "float": 1.5,
-      "short_percent": 8.2,
-      "news_count": 1,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "extreme volume (51.9x)",
-        "accelerating volume (3 days)",
-        "ultra-low float (1.5M)"
-      ],
-      "social_score": 65,
-      "is_trending": true,
-      "red_flags": [
-        "\u26a0\ufe0f EXTREME VOLUME - likely already moved or pump"
-      ]
-    },
-    {
-      "ticker": "NTH",
-      "name": "Nth Cycle Holdings, Inc.",
-      "price3DaysAgo": 3.43,
-      "priceToday": NaN,
-      "predictedMove": "+nan%",
-      "confidence": 60.0,
-      "reasoning": "low float",
-      "keyFactors": [
-        "Gap: nan%",
-        "Volume: 1.4x",
-        "Float: 5.3M"
-      ],
-      "news": "Gap: nan%, Vol: 1.4x",
-      "catalyst": "Technical setup",
-      "gap_percent": NaN,
-      "volume_ratio": 1.4,
-      "float": 5.3,
-      "short_percent": 0,
-      "news_count": 0,
-      "isPrediction": true,
-      "learningWeights": {
-        "gap_weight": 1.0,
-        "volume_weight": 1.0,
-        "news_weight": 1.0,
-        "float_weight": 1.0,
-        "short_weight": 1.0,
-        "sentiment_weight": 1.0,
-        "social_weight": 1.0
-      },
-      "tier": 2,
-      "momentum_indicators": [
-        "accelerating volume (3 days)",
-        "ultra-low float (5.3M)",
-        "micro-cap (178M)"
+        "micro-cap (43M)"
       ],
       "social_score": 0,
       "is_trending": false,
       "red_flags": []
     }
   ],
-  "generatedTime": "2026-12-30 01:35 AM",
-  "targetDate": "2026-12-30",
+  "generatedTime": "2026-12-31 01:35 AM",
+  "targetDate": "2026-12-31",
   "tradingStyle": "DAY_TRADING",
   "learningSystem": {
     "enabled": true,
